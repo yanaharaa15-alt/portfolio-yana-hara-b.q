@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+    <body>
+
+        <nav>
+        <h2>Portfolio</h2>
+        <div>
+        <a href="#">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#skill">Skill</a>
+        <a href="#project">Project</a>
+        <a href="#design">Desain</a>
+        <a href="#hobi">Hobi</a>
+        </div>
+        </nav>
+        
+        <section class="hero">
+        <img src="https://image2url.com/r2/default/images/1773038263517-727893d8-bffc-4a17-a716-3f012c6b8d6f.jpg" alt="Foto Profil Yana Hara">
+        <h1>Yana Hara Bantu Qoswaroh</h1>
+        <div class="typing" id="typing"></div>
+        <div class="social">
+        <a href="https://instagram.com/yanaharaaaaa"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://tiktok.com/@manisraa15_"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://wa.me/6282110789624"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+        </section>
+        
+        <div class="container">
+        <!-- PROFILE -->
+        <div class="card" id="profile">
+        <h2>Profile</h2>
+        <p>Saya adalah seorang mahasiswi aktif di STTI Sony Sugema Karawang yang mengambil jurusan Teknik Informatika. Saya memiliki minat besar dalam pengembangan website dan desain digital.</p>
+        <p>Saya senang mempelajari berbagai teknologi baru yang berkaitan dengan web development seperti HTML dan CSS. Selain itu, saya juga memiliki ketertarikan dalam bidang desain grafis dan UI design untuk menciptakan tampilan website yang menarik, modern, dan nyaman digunakan oleh pengguna.</p>
+        <p>Bagi saya teknologi adalah bidang yang selalu berkembang. Oleh karena itu saya terus meningkatkan kemampuan saya dalam pemrograman, desain, serta kreativitas dalam membuat karya digital.</p>
+        <p style="margin-top:10px;font-weight:600;">Saya berharap portofolio ini dapat memberikan gambaran yang jelas tentang kemampuan dan kreativitas saya. Terima kasih telah meluangkan waktu untuk melihat karya saya.</p>
+        </div>
+        
+        <!-- SKILL -->
+        <div class="card" id="skill">
+        <h2>Skill</h2>
+        <div class="skills">
+        <div class="skill"><i class="fa-brands fa-html5"></i><p>HTML</p></div>
+        <div class="skill"><i class="fa-brands fa-css3-alt"></i><p>CSS</p></div>
+        <div class="skill"><i class="fa-solid fa-palette"></i><p>Desain Grafis</p></div>
+        <div class="skill"><i class="fa-solid fa-pen-nib"></i><p>UI Design</p></div>
+        <div class="skill"><i class="fa-solid fa-photo-film"></i><p>Editing</p></div>
+        </div>
+        </div>
+        
+        <!-- PROJECT -->
+        <div class="card" id="project">
+        <h2>Project</h2>
+        <div class="projects">
+        <div class="project"><h3>Website Portfolio</h3><p>Membuat website portfolio pribadi menggunakan HTML dan CSS.</p></div>
+        <div class="project"><h3>Desain Poster</h3><p>Membuat desain poster dan konten visual menggunakan tools desain grafis.</p></div>
+        <div class="project"><h3>UI Website</h3><p>Mendesain tampilan website modern dan responsif.</p></div>
+        </div>
+        </div>
+        
+        <!-- DESIGN GALLERY -->
+        <div class="card" id="design">
+        <h2>Hasil Desain</h2>
+        <div class="gallery">
+        <img src="https://image2url.com/r2/default/images/1773038929428-f4680c3f-0563-4fd3-89d6-25bf8c46352e.jpg" alt="Desain 1">
+        <img src="https://image2url.com/r2/default/images/1773039107219-d06f0580-d97c-49c7-81d4-d16c87e581bd.jpg" alt="Desain 2">
+        </div>
+        </div>
+        
+        <!-- HOBI -->
+        <div class="card" id="hobi">
+        <h2>Hobi</h2>
+        <p>Hobi saya membaca buku untuk menambah wawasan dan pengetahuan. Selain itu saya sangat menyukai kegiatan mendesain grafis dan membuat tampilan website yang menarik serta kreatif.</p>
+        <p style="margin-top:10px;font-style:italic;">Saya percaya setiap karya adalah cerminan kreativitas dan dedikasi. Semoga portofolio ini dapat memberikan inspirasi dan menunjukkan semangat saya dalam teknologi dan desain.</p>
+        </div>
+        </div>
+        
+        <footer>
+        <p>© 2026 Portfolio Yana Hara - Terima kasih telah mengunjungi!</p>
+        </footer>
+        
+        <script>
+        // Typing effect
+        const text="Web Developer & Designer";
+        let i=0;
+        function typing(){
+          if(i<text.length){
+            document.getElementById("typing").innerHTML+=text.charAt(i);
+            i++;
+            setTimeout(typing,80);
+          }
+        }
+        typing();
+        
+        // Fade in cards on scroll
+        const cards = document.querySelectorAll('.card');
+        function checkCards(){
+          const triggerBottom = window.innerHeight / 5 * 4;
+          cards.forEach(card=>{
+            const cardTop = card.getBoundingClientRect().top;
+            if(cardTop < triggerBottom){
+              card.classList.add('visible');
+            }
+          });
+        }
+        window.addEventListener('scroll', checkCards);
+        checkCards();
+        </script>
+        
+        </body>
+        </html>
